@@ -15,6 +15,4 @@ This tool requires a Groq API key to function.
 1. **Create an account:** Go to [console.groq.com](https://console.groq.com) and sign up for a free account.
 2. **Generate an API Key:** Navigate to the "API Keys" section in the Groq console and click "Create API Key".
 3. **Store it securely:**
-   Copy `.env.example` to a new file named `.env`:
-   ```bash
-   cp .env.example .env
+   Copy the api key into `.env`
