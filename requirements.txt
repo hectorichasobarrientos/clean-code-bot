@@ -1,0 +1,3 @@
+groq==0.4.2
+click==8.1.7
+python-dotenv==1.0.1
